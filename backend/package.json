@@ -1,0 +1,27 @@
+{
+  "name": "my-agent",
+  "//": "ADDED: the Mastra project. The Angular quickstart gives none (its backend step defers to the Copilot Runtime guide, which only shows the runtime side), so this is the Mastra React quickstart's project (`mastra dev`) plus the packages the Background Tasks and Sub-agents pages import (@mastra/libsql, @mastra/memory).",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "mastra dev",
+    "build": "mastra build",
+    "start": "mastra start"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.129",
+    "@mastra/core": "^1.87.0",
+    "@mastra/libsql": "^1.33.0",
+    "@mastra/memory": "^1.42.0",
+    "mastra": "^1.41.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

@@ -1,0 +1,10 @@
+# Mastra build output and deps
+node_modules/
+.mastra/
+dist/
+
+# Environment variables
+.env
+.env.local
+*.db
+*.db-*
