@@ -156,7 +156,7 @@ export const runSlotsAction: PageActionHandler = async (page, config, _root, ctx
 
 /** Headless UI: type in the hand-written textarea, click Send, the reply appears as an article. */
 export const runHeadlessUiAction: PageActionHandler = async (page, config, _root, ctx) => {
-  // HARNESS: the demo lives in frontend-headless/ (:4391), whose verbatim code fails to compile
+  // HARNESS: the demo lives in frontend-headless/ (:4421), whose verbatim code fails to compile
   // with ng serve (it did for Pydantic AI + Angular); with no composer on screen the take fails here.
   await sleep(4000);
   const sent = await sendPrompt(page, config.prompt, {
@@ -167,7 +167,7 @@ export const runHeadlessUiAction: PageActionHandler = async (page, config, _root
   })
     .then(() => true)
     .catch(() => false);
-  if (!sent) return finish(ctx, 'Headless UI app never loaded: ng serve on :4391 failed to compile (TS2739 AbstractAgent on core.runAgent).');
+  if (!sent) return finish(ctx, 'Headless UI app never loaded: ng serve on :4421 failed to compile (TS2739 AbstractAgent on core.runAgent).');
   const replied = await page
     .waitForFunction(
       () => {

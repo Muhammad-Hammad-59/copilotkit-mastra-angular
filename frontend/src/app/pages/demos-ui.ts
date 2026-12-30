@@ -52,14 +52,14 @@ export class ClfCssDemo {}
 export class ClfSlotsDemo {}
 
 // HARNESS: the Headless UI page is kept in its own app as in the reference harness, where its verbatim code once failed `ng serve` and took the whole frontend down;
-// it runs in frontend-headless/ (ng serve :4391). This route only forwards there.
+// it runs in frontend-headless/ (ng serve :4421). This route only forwards there.
 @Component({
   selector: 'app-clf-headless-ui-demo',
   template: ``,
 })
 export class ClfHeadlessUiDemo {
   constructor() {
-    if (typeof window !== 'undefined') window.location.replace('http://localhost:4391/clf-headless-ui/demo');
+    if (typeof window !== 'undefined') window.location.replace('http://localhost:4421/clf-headless-ui/demo');
   }
 }
 

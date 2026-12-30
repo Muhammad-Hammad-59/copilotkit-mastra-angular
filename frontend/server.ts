@@ -3,7 +3,7 @@
  * Runtime to register this backend as the `default` agent at `/api/copilotkit`" and links the Copilot Runtime
  * guide, whose only server is a Next.js route; its "Remote agents" section gives the Mastra wiring
  * (mastra-agents.ts). Shape: the Node listener from @copilotkit/runtime/v2/node (standalone Angular quickstart).
- * Ports: runtime 8620 (doc: 8200), Mastra server 8621 (doc: 4111). Override with PORT / MASTRA_BASE_URL.
+ * Ports: runtime 8720 (doc: 8200), Mastra server 8721 (doc: 4111). Override with PORT / MASTRA_BASE_URL.
  */
 // quickstart : copilot runtime
 import { createServer } from "node:http";
@@ -23,7 +23,7 @@ const runtime = new CopilotRuntime({
 });
 // quickstart : copilot runtime end
 
-const port = Number(process.env["PORT"] ?? 8620); // CHANGED: runtime port 8620 (doc uses 8200; harness port)
+const port = Number(process.env["PORT"] ?? 8720); // CHANGED: runtime port 8720 (doc uses 8200; harness port)
 
 // quickstart : create copilot node listener start
 const copilotListener = createCopilotNodeListener({

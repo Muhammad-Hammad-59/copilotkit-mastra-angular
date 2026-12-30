@@ -3,7 +3,7 @@
  * https://docs.copilotkit.ai/angular/mastra/auth
  *
  * HARNESS: the page shows only the `createCopilotNodeListener(...)` call. `runtime` and
- * `verifySession` are not on the page. server.ts serves this listener under /auth on port 8620,
+ * `verifySession` are not on the page. server.ts serves this listener under /auth on port 8720,
  * so it sees the page's own basePath "/api/copilotkit".
  */
 import { CopilotRuntime } from "@copilotkit/runtime/v2"; // HARNESS

@@ -3,7 +3,7 @@
  * (`readDelegations`, `subAgentRendererConfig`, `SubAgentName`, `this.agentId`, `this.feature` are never
  * defined; kept verbatim in doc-verbatim/multi-agent-subagents/), so this delegation log is written by the
  * harness: it reads the `delegations` slot of the "subagents" agent's state, the slot the page's verbatim
- * tools write to working memory (backend/src/mastra/tools/subagents.ts, served by `mastra dev` on 8621; runtime alias "subagents").
+ * tools write to working memory (backend/src/mastra/tools/subagents.ts, served by `mastra dev` on 8721; runtime alias "subagents").
  */
 import { Component, computed } from '@angular/core';
 import { CopilotChat, injectAgentStore } from '@copilotkit/angular';

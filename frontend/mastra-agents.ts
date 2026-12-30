@@ -8,7 +8,7 @@ import { MastraAgent } from "@ag-ui/mastra";
 import { MastraClient } from "@mastra/client-js";
 
 const mastraClient = new MastraClient({
-  baseUrl: process.env.MASTRA_BASE_URL ?? "http://127.0.0.1:4111", // CHANGED: MASTRA_BASE_URL=http://127.0.0.1:8621 (start-all.sh, the doc's own override; never 4111)
+  baseUrl: process.env.MASTRA_BASE_URL ?? "http://127.0.0.1:4111", // CHANGED: MASTRA_BASE_URL=http://127.0.0.1:8721 (start-all.sh, the doc's own override; never 4111)
 });
 // copilot runtime : remote agents end
 

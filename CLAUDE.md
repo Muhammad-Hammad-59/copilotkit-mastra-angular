@@ -19,12 +19,12 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 ## This harness
 
 - Ports (never 3000 / 8000):
-  - **4390**: frontend (ng serve; doc: 4200)
-  - **4391**: ng serve for frontend-headless/ (Headless UI page only)
-  - **8620**: Copilot Runtime (frontend/server.ts; doc: 8200), /threads mount
-  - **8621**: Mastra server (backend/, the doc's Mastra project, `PORT=8621 npx mastra dev`; doc: 4111)
+  - **4420**: frontend (ng serve; doc: 4200)
+  - **4421**: ng serve for frontend-headless/ (Headless UI page only)
+  - **8720**: Copilot Runtime (frontend/server.ts; doc: 8200), /threads mount
+  - **8721**: Mastra server (backend/, the doc's Mastra project, `PORT=8721 npx mastra dev`; doc: 4111)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
-- Angular has no server route, so the Copilot Runtime is its own Node process (`frontend/server.ts`, 8620); the browser posts to it across origins.
+- Angular has no server route, so the Copilot Runtime is its own Node process (`frontend/server.ts`, 8720); the browser posts to it across origins.
 - Each doc page is a route in `frontend/` with a chrome-free `<route>/demo`; doc snippets that don't compile are kept verbatim in `frontend/doc-verbatim/`.
 - Page statuses come from the team status doc (2-shared/team-doc, Mastra → ANGULAR GUIDE), not probes.
 - Env files: `backend/.env` (`OPENAI_API_KEY`), `frontend/.env.intelligence` (`CPK_INTELLIGENCE_API_KEY`, Threads pages).

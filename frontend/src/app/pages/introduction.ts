@@ -33,15 +33,15 @@ import { DOC_SYNC_DATE, NAV } from '../lib/nav-config';
       <ui-panel heading="Architecture">
         <pre
           class="overflow-x-auto rounded-lg bg-slate-900 p-4 text-xs leading-relaxed text-slate-100"
-        ><code>Browser (Angular 22, ng serve on localhost:4390)
+        ><code>Browser (Angular 22, ng serve on localhost:4420)
   &#124;  &#64;copilotkit/angular — provideCopilotKit, copilot-chat, signal APIs
-  &#124;  POST http://localhost:8620/api/copilotkit
+  &#124;  POST http://localhost:8720/api/copilotkit
   v
-Copilot Runtime  ·  localhost:8620        &#8592; Node, frontend/server.ts
+Copilot Runtime  ·  localhost:8720        &#8592; Node, frontend/server.ts
   &#124;  agents: MastraAgent.getRemoteAgents(&#123; mastraClient &#125;)
-  &#124;  http://127.0.0.1:8621/api/agents/&lt;id&gt;  &#8592; &#64;mastra/client-js
+  &#124;  http://127.0.0.1:8721/api/agents/&lt;id&gt;  &#8592; &#64;mastra/client-js
   v
-Mastra  ·  localhost:8621   &#8592; mastra dev, backend/src/mastra
+Mastra  ·  localhost:8721   &#8592; mastra dev, backend/src/mastra
   v
 OpenAI</code></pre>
 

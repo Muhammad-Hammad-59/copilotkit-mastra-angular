@@ -5,11 +5,11 @@ QA harness for https://docs.copilotkit.ai/angular/mastra. Every reachable doc pa
 ## Layout
 
 ```
-backend/            the Mastra project (`mastra dev`, 8621): src/mastra/index.ts, agents/, tools/
-frontend/           Angular 22 app (ng serve, 4390), one route per doc page; Copilot Runtime frontend/server.ts (8620)
+backend/            the Mastra project (`mastra dev`, 8721): src/mastra/index.ts, agents/, tools/
+frontend/           Angular 22 app (ng serve, 4420), one route per doc page; Copilot Runtime frontend/server.ts (8720)
                     with MastraAgent.getRemoteAgents (frontend/mastra-agents.ts)
 frontend/doc-verbatim/  doc snippets kept as published that don't compile, outside src/ so the other pages build
-frontend-headless/  the Headless UI page alone (ng serve, 4391)
+frontend-headless/  the Headless UI page alone (ng serve, 4421)
 autorecorder/       clip recorder (config/pages.config.ts, actions/); films only ✅ pages
 doc-snapshot/       docs snapshot used by the drift check
 assignment.json     per-page status, findings and clip links
@@ -20,5 +20,5 @@ start-all.sh        starts every server on the harness ports (never 3000 / 8000)
 
 1. `backend/.env`: `OPENAI_API_KEY=...`; for the Threads pages, `frontend/.env.intelligence`: `CPK_INTELLIGENCE_API_KEY=...` (see `.env.example`).
 2. `cd backend && npm install`, `cd frontend && npm install`, `cd frontend-headless && npm install`, then `bash start-all.sh`.
-3. Open http://localhost:4390 (doc routes) or http://localhost:4390/<route>/demo.
+3. Open http://localhost:4420 (doc routes) or http://localhost:4420/<route>/demo.
 4. Record: `cd autorecorder && npm ci && npx playwright install chromium`, then `npm run record -- --list` and `npm run record -- --<page-id>`.

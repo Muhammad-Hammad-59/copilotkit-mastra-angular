@@ -30,7 +30,7 @@
         "serve": {
           "builder": "@angular/build:dev-server",
           "options": {
-            "port": 4391
+            "port": 4421
           },
           "configurations": {
             "development": {

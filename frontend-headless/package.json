@@ -4,7 +4,7 @@
   "private": true,
   "//": "HARNESS: Headless UI page in its own app, so a compile break in its verbatim code cannot stop the other pages. Deps = Angular scaffold + the doc install line only (npm install @copilotkit/angular @angular/cdk @copilotkit/runtime), unpatched.",
   "scripts": {
-    "start": "ng serve --port 4391"
+    "start": "ng serve --port 4421"
   },
   "dependencies": {
     "@angular/cdk": "^22.2.6",
